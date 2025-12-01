@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome Back Silpooo! ❤️</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Animated Background -->
+    <div class="background">
+        <div class="stars"></div>
+        <div class="clouds"></div>
+    </div>
+
+    <!-- Sticky Header -->
+    <header class="sticky-header">
+        <div class="header-content">
+            <span class="arrival-time">✈️ Landing: Dec 30, 2025 • 09:40 IST</span>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <main class="hero-section">
+        <div class="hero-content">
+            <h1 class="main-headline">Welcome back silpooo ❤️</h1>
+
+            <!-- Countdown Timer -->
+            <div class="countdown-container">
+                <div class="countdown-box">
+                    <span class="countdown-value" id="days">00</span>
+                    <span class="countdown-label">Days</span>
+                </div>
+                <div class="countdown-separator">:</div>
+                <div class="countdown-box">
+                    <span class="countdown-value" id="hours">00</span>
+                    <span class="countdown-label">Hours</span>
+                </div>
+                <div class="countdown-separator">:</div>
+                <div class="countdown-box">
+                    <span class="countdown-value" id="minutes">00</span>
+                    <span class="countdown-label">Minutes</span>
+                </div>
+                <div class="countdown-separator">:</div>
+                <div class="countdown-box">
+                    <span class="countdown-value" id="seconds">00</span>
+                    <span class="countdown-label">Seconds</span>
+                </div>
+            </div>
+
+            <!-- Rotating Subtext -->
+            <p class="rotating-subtext" id="subtext">Silpooo, bring chocolates 🍫</p>
+
+            <!-- Flight Path Animation -->
+            <div class="flight-path-container">
+                <svg class="flight-path" viewBox="0 0 800 200" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="pathGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                            <stop offset="0%" style="stop-color:#FF6B9D;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#C371F5;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                    <!-- Curved path from Saudi to India -->
+                    <path id="flightRoute" d="M 50 150 Q 400 50, 750 150" stroke="url(#pathGradient)" stroke-width="3"
+                        fill="none" stroke-dasharray="10,5" opacity="0.6" />
+                    <!-- Start marker (Saudi) -->
+                    <circle cx="50" cy="150" r="8" fill="#FF6B9D" />
+                    <text x="50" y="180" text-anchor="middle" fill="#fff" font-size="14" font-weight="600">🇸🇦
+                        Riyaad</text>
+                    <!-- End marker (India) -->
+                    <circle cx="750" cy="150" r="8" fill="#C371F5" />
+                    <text x="750" y="180" text-anchor="middle" fill="#fff" font-size="14" font-weight="600">Koyikode
+                        🇮🇳</text>
+                </svg>
+                <div class="plane" id="plane">✈️</div>
+            </div>
+        </div>
+
+        <!-- Floating CTA Button -->
+        <button class="floating-cta" id="hugBtn">🤗 Hug Ready!</button>
+    </main>
+
+    <!-- Image Gallery -->
+    <section class="gallery-section">
+        <h2 class="gallery-title">Memories & Moments 📸</h2>
+        <div class="gallery-grid">
+            <div class="gallery-item tall">
+                <img loading="lazy" src="https://drive.google.com/uc?export=view&id=1CgN8SP_aEC3IULIhN3Cq4FRMlV7WJEax"
+                    alt="Beautiful Memory 1" crossorigin="anonymous">
+                <div class="gallery-overlay">
+                    <span class="gallery-emoji">❤️</span>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img loading="lazy" src="https://drive.google.com/uc?export=view&id=1IX9y58PTFMy3i6l7DJBuR4hHdgCqRNnA"
+                    alt="Beautiful Memory 2" crossorigin="anonymous">
+                <div class="gallery-overlay">
+                    <span class="gallery-emoji">✈️</span>
+                </div>
+            </div>
+            <div class="gallery-item wide">
+                <img loading="lazy" src="https://drive.google.com/uc?export=view&id=1Ap2shGolC0B519y2fAmrEH0zsF18bGmc"
+                    alt="Beautiful Memory 3" crossorigin="anonymous">
+                <div class="gallery-overlay">
+                    <span class="gallery-emoji">🌟</span>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img loading="lazy" src="https://drive.google.com/uc?export=view&id=1zK3vQzkquPuQUuToxB84wwDtGkXrdzSK"
+                    alt="Beautiful Memory 4" crossorigin="anonymous">
+                <div class="gallery-overlay">
+                    <span class="gallery-emoji">🎉</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Celebration Modal -->
+    <div class="modal" id="celebrationModal">
+        <div class="modal-content">
+            <h2 class="modal-title">Shilpu has landed! ✈️🇸🇦➡️🇮🇳</h2>
+            <p class="modal-text">Time to collect those hugs and chocolates! 🤗🍫</p>
+
+            <div class="share-section">
+                <input type="text" id="shareText" value="Shilpu just landed! Welcome back! ❤️✈️" readonly>
+                <button class="copy-btn" id="copyBtn">📋 Copy</button>
+            </div>
+
+            <div class="prank-section">
+                <label class="prank-toggle">
+                    <input type="checkbox" id="prankToggle">
+                    <span>Play Prank 😈</span>
+                </label>
+            </div>
+
+            <button class="close-modal" id="closeModal">Close</button>
+        </div>
+    </div>
+
+    <!-- Delayed Banner (Prank) -->
+
+
+    <!-- Confetti Canvas -->
+    <canvas id="confettiCanvas"></canvas>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
