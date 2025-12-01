@@ -340,7 +340,7 @@ document.addEventListener('keydown', (e) => {
 
 // Initialize
 const countdownInterval = setInterval(updateCountdown, 1000);
-const subtextInterval = setInterval(rotateSubtext, 10000); // Rotate every 10 seconds
+const subtextInterval = setInterval(rotateSubtext, 3000); // Rotate every 3 seconds
 
 // Initial update
 updateCountdown();
